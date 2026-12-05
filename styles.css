@@ -103,3 +103,6 @@ header{background:#faf9f6f5}.nav-cta{position:relative;flex-wrap:wrap;gap:8px 24
 
 /* Homepage hero: live flyover traffic + LinkedIn tagline */
 .cinema-traffic{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none;opacity:.95}.cinema-image,.cinema-traffic{transform-origin:62% 40%;animation:scene-entry 1.4s ease-out both,city-drift 40s ease-in-out 1.4s infinite alternate}@keyframes city-drift{from{transform:scale(1)}to{transform:scale(1.06)}}.cinema-title h1.tagline{font-size:clamp(54px,6.6vw,122px);line-height:.92;letter-spacing:-.065em}.cinema-title h1.tagline>span{display:block;white-space:nowrap}@media(max-width:700px){.cinema-traffic{display:none}.cinema-title h1.tagline{font-size:15vw}}@media(prefers-reduced-motion:reduce){.cinema-traffic{display:none}.cinema-image{animation:none}}
+
+video.cinema-image{filter:brightness(.6) contrast(1.12)}
+video.cinema-image.is-night{filter:brightness(.95) contrast(1.1)}
