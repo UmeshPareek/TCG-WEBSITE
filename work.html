@@ -1,71 +1,172 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#a32a20"><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><title>TCG | Work across industries</title><meta name="description" content="TCG's work across food, logistics, real estate, laundry, fintech and more. 30+ businesses advised, built and run since 2025."><link rel="canonical" href="https://www.tcg.ind.in/work"><meta property="og:type" content="website"><meta property="og:site_name" content="The Consulting Group"><meta property="og:title" content="TCG | Work across industries"><meta property="og:description" content="30+ businesses. 10 industries. Operations, growth, finance and technology — joined up."><meta property="og:url" content="https://www.tcg.ind.in/work"><meta property="og:image" content="https://www.tcg.ind.in/assets/city-momentum.png"><meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="/styles.css?v=18work"><link rel="stylesheet" href="/interaction.css?v=18work"><link rel="stylesheet" href="/viewport.css?v=18work">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#a32a20"><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><title>TCG | Work across industries</title><meta name="description" content="TCG's work across food, logistics, real estate, laundry, fintech and more. 30+ businesses advised, built and run since 2025."><link rel="canonical" href="https://www.tcg.ind.in/work"><meta property="og:type" content="website"><meta property="og:site_name" content="The Consulting Group"><meta property="og:title" content="TCG | Work across industries"><meta property="og:description" content="30+ businesses. 10 industries. Operations, growth, finance and technology — joined up."><meta property="og:url" content="https://www.tcg.ind.in/work"><meta property="og:image" content="https://www.tcg.ind.in/assets/city-momentum.png"><meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="/styles.css?v=19work"><link rel="stylesheet" href="/interaction.css?v=19work"><link rel="stylesheet" href="/viewport.css?v=19work">
+
 <style>
-/* ── WORK PAGE ADDITIONS ── */
-.work-hero-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:48px}
-.whs-cell{background:var(--paper);padding:28px 20px}
-.whs-num{font-family:Georgia,serif;font-size:clamp(36px,4vw,56px);font-weight:400;letter-spacing:-.04em;color:var(--ink);line-height:1}
-.whs-num em{font-size:.7em}
-.whs-label{font-size:12px;color:var(--muted);margin-top:5px;line-height:1.4}
+:root{--deep:#1b1513}
+.w-hero{background:var(--deep);color:var(--paper);position:relative;overflow:hidden;padding:150px 0 0}
+.w-hero:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(245,242,235,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(245,242,235,.05) 1px,transparent 1px);background-size:96px 96px;mask-image:linear-gradient(180deg,#000 30%,transparent 95%)}
+.w-hero .wrap{position:relative}
+.w-hero .breadcrumbs,.w-hero .breadcrumbs a{color:rgba(245,242,235,.7)}
+.w-kicker{display:flex;align-items:center;gap:12px;font-size:12px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:#e0a3a6;margin-top:36px}
+.w-kicker:before{content:"";width:28px;height:1px;background:currentColor}
+.w-hero h1{font-family:Georgia,serif;font-weight:400;font-size:clamp(52px,8.4vw,128px);line-height:.94;letter-spacing:-.045em;margin:22px 0 0;max-width:1100px;color:var(--paper)}
+.w-hero h1 em{color:#e0a3a6;font-style:italic}
+.w-hero-row{display:grid;grid-template-columns:1.1fr 1fr;gap:64px;align-items:end;margin-top:48px}
+.w-hero-row p{font-size:19px;line-height:1.6;color:rgba(245,242,235,.82);max-width:520px;margin:0}
+.w-stats{display:grid;grid-template-columns:repeat(4,1fr);border-left:1px solid rgba(245,242,235,.16)}
+.w-stats div{padding:4px 18px;border-right:1px solid rgba(245,242,235,.16)}
+.w-stats b{display:block;font-family:Georgia,serif;font-weight:400;font-size:clamp(34px,3.6vw,52px);letter-spacing:-.04em;line-height:1}
+.w-stats span{display:block;font-size:12px;line-height:1.4;color:rgba(245,242,235,.72);margin-top:8px}
+.marquee{margin-top:88px;border-top:1px solid rgba(245,242,235,.14);padding:26px 0;overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.marquee-track{display:flex;gap:16px;width:max-content;animation:mq 60s linear infinite}
+.marquee:hover .marquee-track{animation-play-state:paused}
+.mq-tile{flex:none;width:176px;height:88px;background:#fff;display:grid;place-items:center;padding:16px 22px;border-radius:2px}
+.mq-tile img{max-width:100%;max-height:56px;object-fit:contain}
+.mq-tile .wordmark{font-family:Georgia,serif;font-size:17px;color:var(--ink);text-align:center;line-height:1.1;letter-spacing:-.01em}
+@keyframes mq{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.marquee-track{animation:none;flex-wrap:wrap;width:auto}}
 
-/* industry section */
-.industry-block{border-bottom:1px solid var(--line);padding:56px 0}
-.industry-block:first-of-type{border-top:1px solid var(--line)}
-.industry-inner{display:grid;grid-template-columns:280px 1fr;gap:64px;align-items:start}
-.ind-label{display:flex;flex-direction:column;gap:10px;position:sticky;top:110px}
-.ind-num{font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
-.ind-title{font-family:Georgia,serif;font-size:clamp(22px,2.4vw,34px);line-height:1.1;letter-spacing:-.025em;color:var(--ink)}
-.ind-desc{font-size:13px;color:var(--muted);line-height:1.6;margin-top:4px;max-width:220px}
-.ind-body{display:flex;flex-direction:column;gap:0}
+.sec-head{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:end;margin-bottom:64px}
+.sec-head h2{font-family:Georgia,serif;font-weight:400;font-size:clamp(40px,5.4vw,80px);line-height:.98;letter-spacing:-.04em;margin:14px 0 0}
+.sec-head p{font-size:17px;line-height:1.65;color:var(--muted);max-width:480px;margin:0}
 
-/* client rows within industry */
-.client-row{border-top:1px solid var(--line);padding:22px 0;display:grid;grid-template-columns:1fr auto;align-items:center;gap:24px}
-.client-row:last-child{border-bottom:1px solid var(--line)}
-.client-name{font-size:17px;font-weight:500;letter-spacing:-.018em;color:var(--ink);line-height:1.2}
-.client-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
-.client-tag{font-size:10px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);border:1px solid var(--line);padding:5px 10px}
-.client-desc{font-size:13px;color:var(--muted);line-height:1.55;margin-top:8px;max-width:480px}
-.client-metric{text-align:right;flex-shrink:0}
-.metric-num{font-family:Georgia,serif;font-size:clamp(24px,2.5vw,38px);font-weight:400;letter-spacing:-.03em;color:var(--ink);line-height:1}
-.metric-num.red{color:var(--red)}
-.metric-label{font-size:11px;color:var(--muted);margin-top:3px;line-height:1.3;max-width:140px;text-align:right}
+/* cases */
+.case{display:grid;grid-template-columns:1.05fr 1fr;gap:0;border-top:1px solid var(--line);padding:72px 0}
+.case:last-child{border-bottom:1px solid var(--line)}
+.case.flip .case-visual{order:2}
+.case-visual{position:relative;min-height:520px;padding:36px;display:flex;flex-direction:column;justify-content:space-between;color:#fff;overflow:hidden}
+.case.flip .case-body{padding:0 64px 0 0}
+.case-body{padding:0 0 0 64px;display:flex;flex-direction:column}
+.case-logo{background:#fff;align-self:flex-start;padding:12px 18px;height:64px;display:flex;align-items:center}
+.case-logo img{max-height:40px;max-width:170px;object-fit:contain}
+.case-logo .wordmark{font-family:Georgia,serif;font-size:20px;color:var(--ink)}
+.case-idx{font-size:12px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--red)}
+.case-body h3{font-family:Georgia,serif;font-weight:400;font-size:clamp(30px,3.2vw,46px);line-height:1.04;letter-spacing:-.03em;margin:14px 0 28px}
+.case-steps{display:grid;gap:0;border-top:1px solid var(--line)}
+.case-steps div{display:grid;grid-template-columns:110px 1fr;gap:20px;padding:16px 0;border-bottom:1px solid var(--line)}
+.case-steps dt{font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);padding-top:3px}
+.case-steps dd{margin:0;font-size:15px;line-height:1.6;color:var(--ink)}
+.case-nums{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:28px}
+.case-nums b{display:block;font-family:Georgia,serif;font-weight:400;font-size:clamp(30px,3vw,44px);letter-spacing:-.035em;line-height:1;color:var(--red)}
+.case-nums span{display:block;font-size:12.5px;line-height:1.4;color:var(--muted);margin-top:6px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:24px}
+.chips span{font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--line);padding:6px 10px;color:var(--ink)}
+.v-cap{font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;opacity:.75}
+.v-big{font-family:Georgia,serif;font-size:clamp(64px,8vw,120px);line-height:.9;letter-spacing:-.05em}
+/* visuals */
+.bars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;align-items:end;height:230px}
+.bar{display:flex;flex-direction:column;justify-content:flex-end;gap:8px;height:100%}
+.bar i{display:block;background:rgba(255,255,255,.22);height:var(--a);transition:height 1.2s cubic-bezier(.2,.7,.2,1)}
+.bar i+i{background:#f2b8a0}
+.bar-pair{display:grid;grid-template-columns:1fr 1fr;gap:6px;align-items:end;height:180px}
+.bar-pair i{height:0}
+.in .bar-pair i{height:var(--h)}
+.bar small{font-size:12px;line-height:1.3;opacity:.85}
+.bar em{color:#fff;font-style:normal;font-family:Georgia,serif;font-size:24px}
+.legend{display:flex;gap:18px;font-size:12px;opacity:.85}
+.legend span:before{content:"";display:inline-block;width:10px;height:10px;margin-right:6px;background:rgba(255,255,255,.22);vertical-align:-1px}
+.legend span+span:before{background:#f2b8a0}
+.stores{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}
+.stores i{aspect-ratio:1;border:1px solid rgba(255,255,255,.35);display:grid;place-items:center;font-style:normal;font-size:11px;opacity:0;transform:scale(.6);transition:.5s}
+.in .stores i{opacity:1;transform:none}
+.stores i.on{background:#5bbfb5;border-color:#5bbfb5;color:#0f1a33}
+.rel{display:grid;gap:10px}
+.rel div{display:grid;grid-template-columns:44px 1fr;align-items:center;gap:14px;padding:10px 14px;background:rgba(255,255,255,.08);opacity:0;transform:translateX(-16px);transition:.6s}
+.in .rel div{opacity:1;transform:none}
+.rel b{font-family:Georgia,serif;font-weight:400;font-size:22px}
+.rel span{font-size:13.5px}
+.flats{display:grid;grid-template-columns:repeat(10,1fr);gap:6px}
+.flats i{aspect-ratio:1;background:rgba(255,255,255,.1);transition:background .3s}
+.in .flats i{background:#ff6a2b}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.cal i{aspect-ratio:1;border:1px solid rgba(255,255,255,.25);font-style:normal;font-size:10px;display:grid;place-items:center;transition:.3s}
+.in .cal i{background:#6fc3ff;color:#0b2342;border-color:#6fc3ff}
+.cal-row{display:flex;justify-content:space-between;font-size:12px;opacity:.85;margin-bottom:10px}
 
-/* featured pull-quote within block */
-.ind-pull{margin-top:4px;padding:20px 24px;background:var(--sand);border-left:3px solid var(--red)}
-.ind-pull p{font-size:14px;font-style:italic;color:var(--ink);line-height:1.6;margin:0}
-.ind-pull cite{font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-top:8px;display:block;font-style:normal}
+/* matrix */
+.matrix-wrap{overflow-x:auto;border:1px solid var(--line);background:var(--paper)}
+.matrix{width:100%;border-collapse:collapse;min-width:820px}
+.matrix th,.matrix td{padding:14px 16px;border-bottom:1px solid var(--line);text-align:center;font-size:14px}
+.matrix th{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);background:var(--sand);position:sticky;top:0}
+.matrix td:first-child,.matrix th:first-child{text-align:left}
+.matrix td:first-child{font-weight:500}
+.matrix td small{display:block;color:var(--muted);font-size:12px;font-weight:400;margin-top:2px}
+.dot{display:inline-block;width:12px;height:12px;border-radius:50%;background:var(--red)}
+.dot.off{background:transparent;border:1px solid var(--line)}
+.matrix tr:hover td{background:#efe9de}
 
-/* all clients grid */
-.clients-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:40px}
-.clients-cell{background:var(--paper);padding:18px 20px}
-.clients-cell-ind{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--red);margin-bottom:4px}
-.clients-cell-name{font-size:14px;font-weight:500;color:var(--ink);line-height:1.3}
+/* index */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:36px}
+.filters button{font:inherit;font-size:13px;padding:10px 16px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer;transition:.2s}
+.filters button:hover{border-color:var(--ink)}
+.filters button.active{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.filters button sup{font-size:10px;margin-left:4px;opacity:.7}
+.cgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+.ccard{background:var(--paper);padding:28px;display:flex;flex-direction:column;gap:14px;min-height:270px;transition:background .25s}
+.ccard:hover{background:#fff}
+.ccard[hidden]{display:none}
+.ccard-top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
+.ccard .lg{max-height:46px;max-width:150px;object-fit:contain}
+.ccard .mono{width:52px;height:52px;display:grid;place-items:center;background:var(--wine);color:var(--paper);font-family:Georgia,serif;font-size:20px;letter-spacing:-.02em}
+.ccard-ind{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--red)}
+.ccard h4{font-size:19px;font-weight:500;letter-spacing:-.02em;margin:0}
+.ccard p{font-size:14px;line-height:1.55;color:var(--muted);margin:0}
+.ccard-m{margin-top:auto;padding-top:14px;border-top:1px solid var(--line);display:flex;align-items:baseline;gap:10px}
+.ccard-m b{font-family:Georgia,serif;font-weight:400;font-size:28px;letter-spacing:-.03em;color:var(--ink)}
+.ccard-m span{font-size:12px;color:var(--muted)}
+.ccard-caps{margin-top:auto;display:flex;flex-wrap:wrap;gap:5px}
+.ccard-m+.ccard-caps{margin-top:0}
+.ccard-caps span{font-size:10px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);border:1px solid var(--line);padding:4px 8px}
 
-/* result strip */
-.result-strip{background:var(--wine);color:var(--paper);padding:48px 0;margin:0}
-.result-strip .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:1px}
-.rs-cell{padding:0 40px 0 0}
-.rs-cell+.rs-cell{padding:0 40px 0 40px;border-left:1px solid rgba(245,242,235,.15)}
-.rs-num{font-family:Georgia,serif;font-size:clamp(44px,5vw,72px);font-weight:400;letter-spacing:-.04em;line-height:1}
-.rs-label{font-size:13px;color:rgba(245,242,235,.82);margin-top:6px;line-height:1.4}
-.rs-client{font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:rgba(245,242,235,.85);margin-bottom:6px}
+/* wall */
+.wall{display:grid;grid-template-columns:repeat(6,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+.wall div{background:#fff;height:120px;display:grid;place-items:center;padding:22px}
+.wall img{max-width:100%;max-height:60px;object-fit:contain;filter:grayscale(1);opacity:.75;transition:.3s}
+.wall div:hover img{filter:none;opacity:1}
+.wall .wordmark{font-family:Georgia,serif;font-size:16px;line-height:1.15;color:var(--ink);text-align:center;opacity:.8}
 
-@media(max-width:900px){
-  .industry-inner{grid-template-columns:1fr;gap:32px}
-  .ind-label{position:static}
-  .work-hero-stats{grid-template-columns:1fr 1fr}
-  .clients-grid{grid-template-columns:repeat(3,1fr)}
-  .result-strip .wrap{grid-template-columns:1fr;gap:32px}
-  .rs-cell,.rs-cell+.rs-cell{padding:0;border:none}
-  .rs-cell+.rs-cell{border-top:1px solid rgba(245,242,235,.15);padding-top:32px}
-  .client-row{grid-template-columns:1fr;gap:12px}
-  .client-metric{text-align:left}
-  .metric-label{text-align:left;max-width:none}
+
+.wall .wall-you{background:var(--wine)}.wall-you a{font-family:Georgia,serif;font-size:17px;line-height:1.2;color:var(--paper);text-align:center;text-decoration:none}.wall-you em{color:#f0c4c6}
+.how{background:var(--wine);color:var(--paper)}
+.how .eyebrow{color:#f0c4c6}
+.how h2{color:var(--paper)}
+.how h2 em{color:#f0c4c6}
+.how-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid rgba(245,242,235,.2);margin-top:56px}
+.how-grid div{padding:28px 28px 0 0}
+.how-grid div+div{padding-left:28px;border-left:1px solid rgba(245,242,235,.2)}
+.how-grid b{font-family:Georgia,serif;font-weight:400;font-size:40px;color:#f0c4c6}
+.how-grid h4{font-size:18px;font-weight:500;margin:14px 0 10px}
+.how-grid p{font-size:14.5px;line-height:1.6;color:rgba(245,242,235,.85);margin:0}
+
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .9s,transform .9s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}}
+
+@media(max-width:1000px){
+ .w-hero-row,.sec-head{grid-template-columns:1fr;gap:36px}
+ .case{grid-template-columns:1fr;padding:48px 0}
+ .case.flip .case-visual{order:0}
+ .case-body,.case.flip .case-body{padding:36px 0 0}
+ .case-visual{min-height:420px}
+ .cgrid{grid-template-columns:1fr 1fr}
+ .wall{grid-template-columns:repeat(4,1fr)}
+ .how-grid{grid-template-columns:1fr 1fr}
+ .how-grid div:nth-child(3){padding-left:0;border-left:0}
 }
-@media(max-width:600px){
-  .work-hero-stats{grid-template-columns:1fr 1fr}
-  .clients-grid{grid-template-columns:repeat(2,1fr)}
-  .industry-block{padding:40px 0}
+@media(max-width:640px){
+ .w-hero{padding-top:120px}
+ .w-stats{grid-template-columns:1fr 1fr;row-gap:24px}
+ .cgrid{grid-template-columns:1fr}
+ .wall{grid-template-columns:repeat(2,1fr)}
+ .case-nums{grid-template-columns:1fr 1fr}
+ .case-steps div{grid-template-columns:1fr;gap:6px}
+ .how-grid{grid-template-columns:1fr}
+ .how-grid div,.how-grid div+div{padding:24px 0 0;border-left:0}
+ .stores{grid-template-columns:repeat(4,1fr)}
+ .case-visual{padding:22px;min-height:380px}
+ .bars{gap:12px}
+ .bar em{font-size:19px}
+ .bar small{font-size:11px}
 }
 </style>
 </head>
@@ -75,464 +176,143 @@
 
 <main id="main" tabindex="-1" data-static>
 
-<!-- ── HERO ── -->
-<section class="page-head">
-  <div class="wrap">
-    <div class="breadcrumbs"><a href="/">Home</a><span>/</span><span>Our work</span></div>
-    <div class="eyebrow">Work across industries</div>
-    <h1>Every floor we've<br><em>fixed and built on.</em></h1>
-    <p class="lead" style="max-width:640px">Operations rebuilt, growth rerouted, capital raised, software shipped. This is the work — across 10 industries and 30+ businesses since 2025.</p>
-    <div class="work-hero-stats">
-      <div class="whs-cell">
-        <div class="whs-num">30<em>+</em></div>
-        <div class="whs-label">Businesses advised<br>and built</div>
-      </div>
-      <div class="whs-cell">
-        <div class="whs-num">10</div>
-        <div class="whs-label">Industries, from<br>kitchens to freight</div>
-      </div>
-      <div class="whs-cell">
-        <div class="whs-num">6</div>
-        <div class="whs-label">Software platforms<br>we built from scratch</div>
-      </div>
-      <div class="whs-cell">
-        <div class="whs-num">4</div>
-        <div class="whs-label">Fundraise mandates<br>running now</div>
-      </div>
-    </div>
+<section class="w-hero">
+ <div class="wrap">
+  <div class="breadcrumbs"><a href="/">Home</a><span>/</span><span>Our work</span></div>
+  <div class="w-kicker">Our work · 2025 – today</div>
+  <h1>We don't hand over<br>a report. <em>We hand over<br>a working business.</em></h1>
+  <div class="w-hero-row">
+   <p>Operations rebuilt, delivery spend turned into revenue, capital raised and software shipped, across 30+ businesses and 10 industries. Here is the work, with the numbers behind it.</p>
+   <div class="w-stats">
+    <div><b data-count="30" data-suffix="+">30+</b><span>Businesses advised and built</span></div>
+    <div><b data-count="10">10</b><span>Industries, kitchens to freight</span></div>
+    <div><b data-count="6">6</b><span>Software platforms shipped</span></div>
+    <div><b data-count="4">4</b><span>Fundraise mandates live</span></div>
+   </div>
   </div>
+ </div>
+ <div class="marquee" aria-label="Clients"><div class="marquee-track"><div class="mq-tile"><img class="lg" src="/assets/logos/clients/kupaico.webp" alt="Kupaico" loading="lazy"></div><div class="mq-tile"><img class="lg" src="/assets/logos/clients/laundry-bhaiya.webp" alt="Laundry Bhaiya" loading="lazy"></div><div class="mq-tile"><img class="lg" src="/assets/logos/clients/gully-bowls.webp" alt="Gully Bowls" loading="lazy"></div><div class="mq-tile"><img class="lg" src="/assets/logos/clients/bungrys.webp" alt="Bungry&#x27;s" loading="lazy"></div><div class="mq-tile"><img class="lg" src="/assets/logos/clients/wok-toss.webp" alt="Wok Toss Hospitality" loading="lazy"></div><div class="mq-tile"><img class="lg" src="/assets/logos/clients/saffron-basil.webp" alt="Saffron Basil" loading="lazy"></div><div class="mq-tile"><img class="lg" src="/assets/logos/clients/tres-leches.webp" alt="Tres Leches Hospitality" loading="lazy"></div><div class="mq-tile"><img class="lg" src="/assets/logos/clients/cashmyrent.webp" alt="Rent N Stay · CashMyRent" loading="lazy"></div><div class="mq-tile"><img class="lg" src="/assets/logos/clients/the-switch.webp" alt="the switch." loading="lazy"></div><div class="mq-tile"><img class="lg" src="/assets/logos/clients/ciao-green.webp" alt="Ciao Green" loading="lazy"></div><div class="mq-tile"><img class="lg" src="/assets/logos/clients/sp-freight.webp" alt="SP Freight Systems" loading="lazy"></div><div class="mq-tile"><img class="lg" src="/assets/logos/clients/prime-logistics.webp" alt="Prime Logistics" loading="lazy"></div><div class="mq-tile"><img class="lg" src="/assets/logos/clients/finvayu.webp" alt="Finvayu" loading="lazy"></div><div class="mq-tile"><img class="lg" src="/assets/logos/clients/wekitsak.webp" alt="Wekitsak" loading="lazy"></div><div class="mq-tile"><span class="lg wordmark">Atlantis Brewpub</span></div><div class="mq-tile"><span class="lg wordmark">Kolhapur Cha Rassa</span></div><div class="mq-tile"><span class="lg wordmark">AARNA</span></div><div class="mq-tile"><span class="lg wordmark">The Sepoy Grande</span></div><div class="mq-tile"><span class="lg wordmark">The Classique</span></div><div class="mq-tile"><span class="lg wordmark">Verte</span></div><div class="mq-tile"><span class="lg wordmark">Modern Taste</span></div><div class="mq-tile"><span class="lg wordmark">Kaarmik</span></div><div class="mq-tile"><span class="lg wordmark">The Kohi Project</span></div><div class="mq-tile"><span class="lg wordmark">SwarnaSqaure</span></div><div class="mq-tile"><span class="lg wordmark">Physio Studio</span></div><div class="mq-tile"><span class="lg wordmark">AI Smart Bin</span></div><div class="mq-tile"><span class="lg wordmark">Layovered</span></div><div class="mq-tile"><span class="lg wordmark">Elysian Trails</span></div><div class="mq-tile"><span class="lg wordmark">Ekaay Hospitality</span></div><div aria-hidden="true" style="display:contents"><div class="mq-tile"><img class="lg" src="/assets/logos/clients/kupaico.webp" alt="Kupaico" loading="lazy"></div><div class="mq-tile"><img class="lg" src="/assets/logos/clients/laundry-bhaiya.webp" alt="Laundry Bhaiya" loading="lazy"></div><div class="mq-tile"><img class="lg" src="/assets/logos/clients/gully-bowls.webp" alt="Gully Bowls" loading="lazy"></div><div class="mq-tile"><img class="lg" src="/assets/logos/clients/bungrys.webp" alt="Bungry&#x27;s" loading="lazy"></div><div class="mq-tile"><img class="lg" src="/assets/logos/clients/wok-toss.webp" alt="Wok Toss Hospitality" loading="lazy"></div><div class="mq-tile"><img class="lg" src="/assets/logos/clients/saffron-basil.webp" alt="Saffron Basil" loading="lazy"></div><div class="mq-tile"><img class="lg" src="/assets/logos/clients/tres-leches.webp" alt="Tres Leches Hospitality" loading="lazy"></div><div class="mq-tile"><img class="lg" src="/assets/logos/clients/cashmyrent.webp" alt="Rent N Stay · CashMyRent" loading="lazy"></div><div class="mq-tile"><img class="lg" src="/assets/logos/clients/the-switch.webp" alt="the switch." loading="lazy"></div><div class="mq-tile"><img class="lg" src="/assets/logos/clients/ciao-green.webp" alt="Ciao Green" loading="lazy"></div><div class="mq-tile"><img class="lg" src="/assets/logos/clients/sp-freight.webp" alt="SP Freight Systems" loading="lazy"></div><div class="mq-tile"><img class="lg" src="/assets/logos/clients/prime-logistics.webp" alt="Prime Logistics" loading="lazy"></div><div class="mq-tile"><img class="lg" src="/assets/logos/clients/finvayu.webp" alt="Finvayu" loading="lazy"></div><div class="mq-tile"><img class="lg" src="/assets/logos/clients/wekitsak.webp" alt="Wekitsak" loading="lazy"></div><div class="mq-tile"><span class="lg wordmark">Atlantis Brewpub</span></div><div class="mq-tile"><span class="lg wordmark">Kolhapur Cha Rassa</span></div><div class="mq-tile"><span class="lg wordmark">AARNA</span></div><div class="mq-tile"><span class="lg wordmark">The Sepoy Grande</span></div><div class="mq-tile"><span class="lg wordmark">The Classique</span></div><div class="mq-tile"><span class="lg wordmark">Verte</span></div><div class="mq-tile"><span class="lg wordmark">Modern Taste</span></div><div class="mq-tile"><span class="lg wordmark">Kaarmik</span></div><div class="mq-tile"><span class="lg wordmark">The Kohi Project</span></div><div class="mq-tile"><span class="lg wordmark">SwarnaSqaure</span></div><div class="mq-tile"><span class="lg wordmark">Physio Studio</span></div><div class="mq-tile"><span class="lg wordmark">AI Smart Bin</span></div><div class="mq-tile"><span class="lg wordmark">Layovered</span></div><div class="mq-tile"><span class="lg wordmark">Elysian Trails</span></div><div class="mq-tile"><span class="lg wordmark">Ekaay Hospitality</span></div></div></div></div>
 </section>
 
-<!-- ── RESULTS STRIP ── -->
-<section class="result-strip">
-  <div class="wrap">
-    <div class="rs-cell">
-      <div class="rs-client">Atlantis Brewpub</div>
-      <div class="rs-num">+41.5%</div>
-      <div class="rs-label">Order value in one month, from smarter delivery-app spend</div>
-    </div>
-    <div class="rs-cell">
-      <div class="rs-client">Kupaico</div>
-      <div class="rs-num">11</div>
-      <div class="rs-label">Laundry stores on one operating system, MIS and app</div>
-    </div>
-    <div class="rs-cell">
-      <div class="rs-client">SP Freight Systems</div>
-      <div class="rs-num">6</div>
-      <div class="rs-label">Releases of a freight OS — from Excel to live profit per trip</div>
-    </div>
-  </div>
-</section>
-
-<!-- ── INDUSTRIES ── -->
 <section class="section">
-<div class="wrap">
-
-  <!-- 01 · Food, QSR & Cloud Kitchens -->
-  <div class="industry-block">
-    <div class="industry-inner">
-      <div class="ind-label">
-        <span class="ind-num">01</span>
-        <div class="ind-title">Food, QSR &amp; cloud kitchens</div>
-        <p class="ind-desc">Costed SOPs, outlet and franchise models, delivery-app strategy and investor-ready financials.</p>
-      </div>
-      <div class="ind-body">
-        <div class="client-row">
-          <div>
-            <div class="client-name">Gully Bowls</div>
-            <div class="client-tags"><span class="client-tag">Operations</span><span class="client-tag">Finance</span><span class="client-tag">Franchise</span></div>
-            <p class="client-desc">Nine costed SOP workbooks, a full kitchen-to-counter process map and an outlet model that holds up at a second location. The numbers and the operations speak the same language.</p>
-          </div>
-          <div class="client-metric">
-            <div class="metric-num">9</div>
-            <div class="metric-label">Costed SOP workbooks</div>
-          </div>
-        </div>
-        <div class="client-row">
-          <div>
-            <div class="client-name">Bungry's</div>
-            <div class="client-tags"><span class="client-tag">Finance</span><span class="client-tag">Franchise deck</span><span class="client-tag">Books</span></div>
-            <p class="client-desc">Books cleaned up from a bank statement and supplier pile into a full P&L. GST and income tax filed. Franchise deck with accurate margins — corrected before it went out.</p>
-          </div>
-        </div>
-        <div class="client-row">
-          <div>
-            <div class="client-name">Kolhapur Cha Rassa</div>
-            <div class="client-tags"><span class="client-tag">Finance</span><span class="client-tag">Investor deck</span></div>
-            <p class="client-desc">Financial model and investor deck for a regional QSR brand looking to raise its first round.</p>
-          </div>
-        </div>
-        <div class="client-row">
-          <div>
-            <div class="client-name">Wok Toss Hospitality</div>
-            <div class="client-tags"><span class="client-tag">Operations</span><span class="client-tag">Partner</span></div>
-            <p class="client-desc">Partner on the Atlantis Brewpub delivery-app engagement. Wok Toss brought the kitchen network; we brought the strategy.</p>
-          </div>
-        </div>
-      </div>
-    </div>
+ <div class="wrap">
+  <div class="sec-head reveal">
+   <div><div class="eyebrow">Selected cases</div><h2>Five businesses.<br><em>Before and after.</em></h2></div>
+   <p>Each one started with a problem the owner could feel but not see. Here is what it was, what we built, and the number that moved.</p>
   </div>
-
-  <!-- 02 · Restaurants & Delivery Apps -->
-  <div class="industry-block">
-    <div class="industry-inner">
-      <div class="ind-label">
-        <span class="ind-num">02</span>
-        <div class="ind-title">Restaurants &amp; delivery apps</div>
-        <p class="ind-desc">Turning delivery-app budgets from a discount machine into a revenue line.</p>
-      </div>
-      <div class="ind-body">
-        <div class="client-row">
-          <div>
-            <div class="client-name">Atlantis Brewpub</div>
-            <div class="client-tags"><span class="client-tag">Delivery-app growth</span><span class="client-tag">Spend strategy</span></div>
-            <p class="client-desc">The restaurant was spending on Swiggy and Zomato with no plan behind it. We rebuilt the channel strategy: order value up 41.5% in one month, payout reaching the restaurant up 40.6%, ad spend as a share of sales down 39%. Two of the busiest Saturdays were also identified as days the apps had been switched off.</p>
-          </div>
-          <div class="client-metric">
-            <div class="metric-num red">+41.5%</div>
-            <div class="metric-label">Order value, one month</div>
-          </div>
-        </div>
-        <div class="client-row">
-          <div>
-            <div class="client-name">Saffron Basil</div>
-            <div class="client-tags"><span class="client-tag">Delivery-app growth</span></div>
-            <p class="client-desc">Delivery-channel review and spend rationalisation.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- 03 · Hotels & Hospitality -->
-  <div class="industry-block">
-    <div class="industry-inner">
-      <div class="ind-label">
-        <span class="ind-num">03</span>
-        <div class="ind-title">Hotels &amp; hospitality</div>
-        <p class="ind-desc">Store systems, vendor SOPs, outlet P&Ls and raw-material masters for hospitality businesses.</p>
-      </div>
-      <div class="ind-body">
-        <div class="client-row">
-          <div>
-            <div class="client-name">AARNA</div>
-            <div class="client-tags"><span class="client-tag">Operations</span><span class="client-tag">Inventory</span></div>
-            <p class="client-desc">252 raw materials coded and organised into one master. The kitchen finally knows what it has and what it costs.</p>
-          </div>
-          <div class="client-metric">
-            <div class="metric-num">252</div>
-            <div class="metric-label">Raw materials in one master</div>
-          </div>
-        </div>
-        <div class="client-row">
-          <div>
-            <div class="client-name">The Sepoy Grande</div>
-            <div class="client-tags"><span class="client-tag">Operations</span><span class="client-tag">Finance</span></div>
-            <p class="client-desc">Operating systems and financial structures for a boutique hotel property.</p>
-          </div>
-        </div>
-        <div class="client-row">
-          <div>
-            <div class="client-name">The Classique</div>
-            <div class="client-tags"><span class="client-tag">Operations</span></div>
-            <p class="client-desc">SOP and outlet-level MIS work.</p>
-          </div>
-        </div>
-        <div class="client-row">
-          <div>
-            <div class="client-name">Tres Leches Hospitality</div>
-            <div class="client-tags"><span class="client-tag">Partner</span></div>
-            <p class="client-desc">Hospitality partner on shared engagements.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- 04 · Laundry & Home Services -->
-  <div class="industry-block">
-    <div class="industry-inner">
-      <div class="ind-label">
-        <span class="ind-num">04</span>
-        <div class="ind-title">Laundry &amp; home services</div>
-        <p class="ind-desc">Operating systems, apps and MIS for laundry networks and doorstep service brands.</p>
-      </div>
-      <div class="ind-body">
-        <div class="client-row">
-          <div>
-            <div class="client-name">Kupaico</div>
-            <div class="client-tags"><span class="client-tag">Operations</span><span class="client-tag">Technology</span><span class="client-tag">Finance</span><span class="client-tag">Brand</span></div>
-            <p class="client-desc">Every partner store was running its own way with no shared system. We built the brand, the website, a scaling plan, partner agreements, payroll, monthly MIS and the Kupaico Track app — the operating system every store now runs on. 11 stores, 6 partner brands, 30+ trained staff, a profit statement every month.</p>
-          </div>
-          <div class="client-metric">
-            <div class="metric-num">11</div>
-            <div class="metric-label">Stores on one system · 6 brands</div>
-          </div>
-        </div>
-        <div class="client-row">
-          <div>
-            <div class="client-name">Laundry Bhaiya</div>
-            <div class="client-tags"><span class="client-tag">Technology</span><span class="client-tag">Brand</span><span class="client-tag">Operations</span></div>
-            <p class="client-desc">A doorstep laundry brand arriving as a WhatsApp number and an idea. We built three apps on one platform: a customer-facing website with a three-step pickup flow, an admin console for order management and settlements, and a partner app for pickups and payouts. 66 automated tests on data rules keep the records clean.</p>
-          </div>
-          <div class="client-metric">
-            <div class="metric-num">3</div>
-            <div class="metric-label">Apps on one platform</div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- 05 · Real Estate & Co-living -->
-  <div class="industry-block">
-    <div class="industry-inner">
-      <div class="ind-label">
-        <span class="ind-num">05</span>
-        <div class="ind-title">Real estate &amp; co-living</div>
-        <p class="ind-desc">Daily reconciliation, PropTech products and co-living set-ups from zero.</p>
-      </div>
-      <div class="ind-body">
-        <div class="client-row">
-          <div>
-            <div class="client-name">Rent N Stay · CashMyRent</div>
-            <div class="client-tags"><span class="client-tag">Finance</span><span class="client-tag">Technology</span><span class="client-tag">Operations</span></div>
-            <p class="client-desc">An operations and cash-flow audit turned into a product. We built inventory and cash-flow portals, then CashMyRent — handling rent collection, check-ins, reconciliation and payouts. Cash that was checked once a month in a spreadsheet is now reconciled daily.</p>
-          </div>
-          <div class="client-metric">
-            <div class="metric-num">Daily</div>
-            <div class="metric-label">Rent reconciliation — was monthly</div>
-          </div>
-        </div>
-        <div class="client-row">
-          <div>
-            <div class="client-name">the switch.</div>
-            <div class="client-tags"><span class="client-tag">Finance</span><span class="client-tag">Legal set-up</span><span class="client-tag">Technology</span></div>
-            <p class="client-desc">A co-living company built from zero: LLP incorporation, GST and income tax, master leases and investor agreements. A 50-flat financial model with two investor return options, a prospectus, a brand system and a website with its own admin panel.</p>
-          </div>
-          <div class="client-metric">
-            <div class="metric-num">50</div>
-            <div class="metric-label">Flats — incorporated, financed and launched</div>
-          </div>
-        </div>
-        <div class="client-row">
-          <div>
-            <div class="client-name">Ciao Green</div>
-            <div class="client-tags"><span class="client-tag">Finance</span><span class="client-tag">Investor deck</span></div>
-            <p class="client-desc">Financial model and investor materials for a real estate project seeking capital.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- 06 · Logistics & Supply Chain -->
-  <div class="industry-block">
-    <div class="industry-inner">
-      <div class="ind-label">
-        <span class="ind-num">06</span>
-        <div class="ind-title">Logistics &amp; supply chain</div>
-        <p class="ind-desc">Operating systems with live profit per trip, and sales material for fleets that need to look the part.</p>
-      </div>
-      <div class="ind-body">
-        <div class="client-row">
-          <div>
-            <div class="client-name">SP Freight Systems</div>
-            <div class="client-tags"><span class="client-tag">Technology</span><span class="client-tag">Operations</span><span class="client-tag">Finance</span></div>
-            <p class="client-desc">Placements, brokers and bills were spread across Excel. No live picture of profit per trip. We built a freight operating system in six releases: placements, payment tracking, full editing with auto-distance, GST and Tally-ready exports, security and broker management. The numbers are live; the Excel is closed.</p>
-          </div>
-          <div class="client-metric">
-            <div class="metric-num">6</div>
-            <div class="metric-label">OS releases shipped</div>
-          </div>
-        </div>
-        <div class="client-row">
-          <div>
-            <div class="client-name">Prime Logistics (Prime Atlas Group)</div>
-            <div class="client-tags"><span class="client-tag">Brand</span><span class="client-tag">Marketing</span><span class="client-tag">Technology</span></div>
-            <p class="client-desc">Sales and marketing material for a 1,000+ vehicle fleet. Brand identity, website and a capability deck that makes the scale legible to enterprise clients.</p>
-          </div>
-          <div class="client-metric">
-            <div class="metric-num">1,000<em style="font-size:.6em">+</em></div>
-            <div class="metric-label">Vehicles, with brand to match</div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- 07 · Consumer Brands & Retail -->
-  <div class="industry-block">
-    <div class="industry-inner">
-      <div class="ind-label">
-        <span class="ind-num">07</span>
-        <div class="ind-title">Consumer brands &amp; retail</div>
-        <p class="ind-desc">Channel entry, go-to-market and fundraise preparation for consumer-facing businesses.</p>
-      </div>
-      <div class="ind-body">
-        <div class="client-row">
-          <div>
-            <div class="client-name">Verte</div>
-            <div class="client-tags"><span class="client-tag">Finance</span><span class="client-tag">Investor deck</span><span class="client-tag">Raise</span></div>
-            <p class="client-desc">Financial model and investor deck for a consumer brand seeking equity capital.</p>
-          </div>
-        </div>
-        <div class="client-row">
-          <div>
-            <div class="client-name">Modern Taste</div>
-            <div class="client-tags"><span class="client-tag">Growth</span><span class="client-tag">Go-to-market</span></div>
-            <p class="client-desc">Go-to-market and channel strategy for a consumer food brand entering organised retail.</p>
-          </div>
-        </div>
-        <div class="client-row">
-          <div>
-            <div class="client-name">Kaarmik</div>
-            <div class="client-tags"><span class="client-tag">Finance</span><span class="client-tag">Strategy</span></div>
-            <p class="client-desc">Strategy and financial structuring for a consumer-services business.</p>
-          </div>
-        </div>
-        <div class="client-row">
-          <div>
-            <div class="client-name">The Kohi Project</div>
-            <div class="client-tags"><span class="client-tag">Operations</span><span class="client-tag">Procurement</span></div>
-            <p class="client-desc">Raw-material master and procurement tracking across Hyperpure invoices. Daily closing stock in one place.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- 08 · Fintech & Financial Services -->
-  <div class="industry-block">
-    <div class="industry-inner">
-      <div class="ind-label">
-        <span class="ind-num">08</span>
-        <div class="ind-title">Fintech &amp; financial services</div>
-        <p class="ind-desc">Legal, tax and escrow operating models for financial products that need a lawful route.</p>
-      </div>
-      <div class="ind-body">
-        <div class="client-row">
-          <div>
-            <div class="client-name">SwarnaSqaure</div>
-            <div class="client-tags"><span class="client-tag">Finance</span><span class="client-tag">Legal model</span><span class="client-tag">Investor deck</span></div>
-            <p class="client-desc">A gold-trading business where booking for later delivery could be classified as a forward contract — an unlicensed securities instrument. We identified the legal trap and built the lawful route. Financial model and investor deck followed.</p>
-          </div>
-        </div>
-        <div class="client-row">
-          <div>
-            <div class="client-name">Finvayu</div>
-            <div class="client-tags"><span class="client-tag">Finance</span><span class="client-tag">Investor deck</span></div>
-            <p class="client-desc">Financial model and investor deck for a fintech business in the capital-access space.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- 09 · Health & Wellness -->
-  <div class="industry-block">
-    <div class="industry-inner">
-      <div class="ind-label">
-        <span class="ind-num">09</span>
-        <div class="ind-title">Health &amp; wellness</div>
-        <p class="ind-desc">Investor-ready models for clinics and wellness businesses, with leaner capex built in.</p>
-      </div>
-      <div class="ind-body">
-        <div class="client-row">
-          <div>
-            <div class="client-name">Physio Studio</div>
-            <div class="client-tags"><span class="client-tag">Finance</span><span class="client-tag">Investor deck</span></div>
-            <p class="client-desc">The clinic's financial model had a margin formula that divided by costs instead of revenue — showing 100% margins that didn't exist. We caught it, rebuilt the model, trimmed the capex plan and made the deck investor-ready.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- 10 · Startups, Tech & Travel -->
-  <div class="industry-block">
-    <div class="industry-inner">
-      <div class="ind-label">
-        <span class="ind-num">10</span>
-        <div class="ind-title">Startups, tech &amp; travel</div>
-        <p class="ind-desc">Pricing, go-to-market strategy and investor reviews for early-stage businesses across categories.</p>
-      </div>
-      <div class="ind-body">
-        <div class="client-row">
-          <div>
-            <div class="client-name">AI Smart Bin</div>
-            <div class="client-tags"><span class="client-tag">Growth</span><span class="client-tag">Go-to-market</span></div>
-            <p class="client-desc">Go-to-market strategy and commercial model for a cleantech startup entering the municipal waste sector.</p>
-          </div>
-        </div>
-        <div class="client-row">
-          <div>
-            <div class="client-name">Wekitsak</div>
-            <div class="client-tags"><span class="client-tag">Growth</span><span class="client-tag">Pricing</span></div>
-            <p class="client-desc">Pricing model and go-to-market strategy for a B2B tech product.</p>
-          </div>
-        </div>
-        <div class="client-row">
-          <div>
-            <div class="client-name">Layovered</div>
-            <div class="client-tags"><span class="client-tag">Finance</span><span class="client-tag">Equity &amp; debt</span></div>
-            <p class="client-desc">Financial model and capital structure for a travel-category startup.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-</div><!-- /wrap -->
+  <article class="case">
+ <div class="case-visual reveal" style="background:#13213f">
+  <div class="case-logo"><img src="/assets/logos/clients/kupaico.webp" alt="Kupaico"></div>
+  <div><div class="v-cap">Stores live on Kupaico Track</div><div class="stores" style="margin-top:18px"><i class="on" style="transition-delay:0ms">01</i><i class="on" style="transition-delay:70ms">02</i><i class="on" style="transition-delay:140ms">03</i><i class="on" style="transition-delay:210ms">04</i><i class="on" style="transition-delay:280ms">05</i><i class="on" style="transition-delay:350ms">06</i><i class="on" style="transition-delay:420ms">07</i><i class="on" style="transition-delay:490ms">08</i><i class="on" style="transition-delay:560ms">09</i><i class="on" style="transition-delay:630ms">10</i><i class="on" style="transition-delay:700ms">11</i><i style="transition-delay:800ms">+</i></div></div><div class="v-big">11<span style="font-size:.35em;letter-spacing:0"> stores</span></div>
+ </div>
+ <div class="case-body reveal">
+  <div class="case-idx">Case 01 · Laundry network</div>
+  <h3>Eleven stores, each running its own way. Now one operating system.</h3>
+  <dl class="case-steps"><div><dt>The problem</dt><dd>Partner stores ran on their own habits: no shared process, no shared numbers, no shared brand.</dd></div><div><dt>What we did</dt><dd>Built the brand and website, a scaling plan, partner agreements, payroll, monthly MIS and Kupaico Track, the app every store now runs on.</dd></div><div><dt>The result</dt><dd>Every store closes the month with a profit statement, and every order moves through the same seven stages.</dd></div></dl>
+  <div class="case-nums"><div><b>11</b><span>stores on one system</span></div><div><b>6</b><span>partner brands</span></div><div><b>30+</b><span>staff trained</span></div></div>
+  <div class="chips"><span>Brand</span><span>Website</span><span>MIS</span><span>Payroll</span><span>Partner agreements</span><span>Track app</span></div>
+ </div>
+</article><article class="case flip">
+ <div class="case-visual reveal" style="background:#3a1519">
+  <div class="case-logo"><span class="wordmark">Atlantis Brewpub</span></div>
+  <div class="legend"><span>Before</span><span>After one month</span></div><div class="bars"><div class="bar"><div class="bar-pair"><i style="--h:58%"></i><i style="--h:82%"></i></div><em>+41.5%</em><small>Order value</small></div><div class="bar"><div class="bar-pair"><i style="--h:56%"></i><i style="--h:79%"></i></div><em>+40.6%</em><small>Payout</small></div><div class="bar"><div class="bar-pair"><i style="--h:80%"></i><i style="--h:49%"></i></div><em>−39%</em><small>Ad spend share</small></div></div>
+ </div>
+ <div class="case-body reveal">
+  <div class="case-idx">Case 02 · Restaurant · delivery apps</div>
+  <h3>Delivery apps were a discount machine. We made them a revenue line.</h3>
+  <dl class="case-steps"><div><dt>The problem</dt><dd>Swiggy and Zomato spend with no plan behind it. Discounts up, payout down, and nobody knew why.</dd></div><div><dt>What we did</dt><dd>Rebuilt the channel strategy: spend tied to outcomes, menu and offer logic reworked, live days audited.</dd></div><div><dt>The result</dt><dd>Within one month, order value and the payout reaching the restaurant both jumped, on less ad spend. We also found two of the busiest Saturdays had the apps switched off.</dd></div></dl>
+  <div class="case-nums"><div><b>+41.5%</b><span>order value, one month</span></div><div><b>+40.6%</b><span>payout to the restaurant</span></div><div><b>−39%</b><span>ad spend as share of sales</span></div></div>
+  <div class="chips"><span>Swiggy</span><span>Zomato</span><span>Spend strategy</span><span>Menu & offers</span></div>
+ </div>
+</article><article class="case">
+ <div class="case-visual reveal" style="background:#0f2f5c">
+  <div class="case-logo"><img src="/assets/logos/clients/sp-freight.webp" alt="SP Freight Systems"></div>
+  <div class="v-cap">Release log</div><div class="rel"><div style="transition-delay:0ms"><b>R1</b><span>Placements</span></div><div style="transition-delay:120ms"><b>R2</b><span>Payment tracking</span></div><div style="transition-delay:240ms"><b>R3</b><span>Full editing, auto-distance</span></div><div style="transition-delay:360ms"><b>R4</b><span>GST & Tally-ready exports</span></div><div style="transition-delay:480ms"><b>R5</b><span>Security</span></div><div style="transition-delay:600ms"><b>R6</b><span>Broker management</span></div></div>
+ </div>
+ <div class="case-body reveal">
+  <div class="case-idx">Case 03 · Logistics</div>
+  <h3>Placements, brokers and bills lived in Excel. Now profit per trip is live.</h3>
+  <dl class="case-steps"><div><dt>The problem</dt><dd>No live picture of what each trip made. Every answer meant a day in spreadsheets.</dd></div><div><dt>What we did</dt><dd>Built a freight operating system in six releases, each one live before the next began.</dd></div><div><dt>The result</dt><dd>The numbers are live, the books export straight to Tally, and the Excel is closed.</dd></div></dl>
+  <div class="case-nums"><div><b>6</b><span>releases shipped</span></div><div><b>Live</b><span>profit per trip</span></div><div><b>0</b><span>spreadsheets left</span></div></div>
+  <div class="chips"><span>Custom software</span><span>GST</span><span>Tally exports</span><span>Broker management</span></div>
+ </div>
+</article><article class="case flip">
+ <div class="case-visual reveal" style="background:#151110">
+  <div class="case-logo"><img src="/assets/logos/clients/the-switch.webp" alt="the switch."></div>
+  <div><div class="v-cap">50 flats, modelled one by one</div><div class="flats" style="margin-top:18px"><i style="transition-delay:0ms"></i><i style="transition-delay:25ms"></i><i style="transition-delay:50ms"></i><i style="transition-delay:75ms"></i><i style="transition-delay:100ms"></i><i style="transition-delay:125ms"></i><i style="transition-delay:150ms"></i><i style="transition-delay:175ms"></i><i style="transition-delay:200ms"></i><i style="transition-delay:225ms"></i><i style="transition-delay:250ms"></i><i style="transition-delay:275ms"></i><i style="transition-delay:300ms"></i><i style="transition-delay:325ms"></i><i style="transition-delay:350ms"></i><i style="transition-delay:375ms"></i><i style="transition-delay:400ms"></i><i style="transition-delay:425ms"></i><i style="transition-delay:450ms"></i><i style="transition-delay:475ms"></i><i style="transition-delay:500ms"></i><i style="transition-delay:525ms"></i><i style="transition-delay:550ms"></i><i style="transition-delay:575ms"></i><i style="transition-delay:600ms"></i><i style="transition-delay:625ms"></i><i style="transition-delay:650ms"></i><i style="transition-delay:675ms"></i><i style="transition-delay:700ms"></i><i style="transition-delay:725ms"></i><i style="transition-delay:750ms"></i><i style="transition-delay:775ms"></i><i style="transition-delay:800ms"></i><i style="transition-delay:825ms"></i><i style="transition-delay:850ms"></i><i style="transition-delay:875ms"></i><i style="transition-delay:900ms"></i><i style="transition-delay:925ms"></i><i style="transition-delay:950ms"></i><i style="transition-delay:975ms"></i><i style="transition-delay:1000ms"></i><i style="transition-delay:1025ms"></i><i style="transition-delay:1050ms"></i><i style="transition-delay:1075ms"></i><i style="transition-delay:1100ms"></i><i style="transition-delay:1125ms"></i><i style="transition-delay:1150ms"></i><i style="transition-delay:1175ms"></i><i style="transition-delay:1200ms"></i><i style="transition-delay:1225ms"></i></div></div><div class="v-big" style="color:#ff6a2b">50</div>
+ </div>
+ <div class="case-body reveal">
+  <div class="case-idx">Case 04 · Co-living</div>
+  <h3>A co-living company, built from zero.</h3>
+  <dl class="case-steps"><div><dt>The problem</dt><dd>An idea, a building and investors waiting. No entity, no leases, no numbers.</dd></div><div><dt>What we did</dt><dd>LLP incorporation, GST and income tax, master leases, investor agreements, a 50-flat model with two return options, a prospectus, a brand system and a website with its own admin.</dd></div><div><dt>The result</dt><dd>A company that can take investor money lawfully and show them exactly what it returns.</dd></div></dl>
+  <div class="case-nums"><div><b>50</b><span>flats modelled</span></div><div><b>2</b><span>investor return options</span></div><div><b>1</b><span>brand, site and admin</span></div></div>
+  <div class="chips"><span>LLP set-up</span><span>Leases</span><span>Financial model</span><span>Prospectus</span><span>Brand</span><span>Website</span></div>
+ </div>
+</article><article class="case">
+ <div class="case-visual reveal" style="background:#0b2342">
+  <div class="case-logo"><img src="/assets/logos/clients/cashmyrent.webp" alt="Rent N Stay · CashMyRent"></div>
+  <div><div class="cal-row"><span class="v-cap">Before: 1 check a month</span><span class="v-cap">Now: every day</span></div><div class="cal"><i style="transition-delay:0ms">1</i><i style="transition-delay:22ms">2</i><i style="transition-delay:44ms">3</i><i style="transition-delay:66ms">4</i><i style="transition-delay:88ms">5</i><i style="transition-delay:110ms">6</i><i style="transition-delay:132ms">7</i><i style="transition-delay:154ms">8</i><i style="transition-delay:176ms">9</i><i style="transition-delay:198ms">10</i><i style="transition-delay:220ms">11</i><i style="transition-delay:242ms">12</i><i style="transition-delay:264ms">13</i><i style="transition-delay:286ms">14</i><i style="transition-delay:308ms">15</i><i style="transition-delay:330ms">16</i><i style="transition-delay:352ms">17</i><i style="transition-delay:374ms">18</i><i style="transition-delay:396ms">19</i><i style="transition-delay:418ms">20</i><i style="transition-delay:440ms">21</i><i style="transition-delay:462ms">22</i><i style="transition-delay:484ms">23</i><i style="transition-delay:506ms">24</i><i style="transition-delay:528ms">25</i><i style="transition-delay:550ms">26</i><i style="transition-delay:572ms">27</i><i style="transition-delay:594ms">28</i></div></div>
+ </div>
+ <div class="case-body reveal">
+  <div class="case-idx">Case 05 · Real estate · PropTech</div>
+  <h3>Rent checked once a month in a spreadsheet. Now reconciled every day.</h3>
+  <dl class="case-steps"><div><dt>The problem</dt><dd>An operations and cash-flow audit showed money moving faster than anyone could see it.</dd></div><div><dt>What we did</dt><dd>Built inventory and cash-flow portals, then CashMyRent: rent collection, check-ins, reconciliation and payouts in one product.</dd></div><div><dt>The result</dt><dd>The audit became a product. Cash is reconciled daily, not discovered monthly.</dd></div></dl>
+  <div class="case-nums"><div><b>Daily</b><span>reconciliation</span></div><div><b>1</b><span>product from an audit</span></div><div><b>4</b><span>workflows in one place</span></div></div>
+  <div class="chips"><span>Audit</span><span>Portals</span><span>CashMyRent</span><span>Payouts</span></div>
+ </div>
+</article>
+ </div>
 </section>
 
-<!-- ── ALL CLIENTS ── -->
-<section class="section sand">
-  <div class="wrap">
-    <div class="eyebrow">The full client list</div>
-    <h2>Every business<br><em>we've worked with.</em></h2>
-    <p style="max-width:560px;margin-top:12px">30+ businesses since 2025. Some are featured above. All of them trusted us with real work — operations, money, software or the story they tell investors.</p>
-    <div class="clients-grid">
-      <div class="clients-cell"><div class="clients-cell-ind">Food &amp; QSR</div><div class="clients-cell-name">Gully Bowls</div></div>
-      <div class="clients-cell"><div class="clients-cell-ind">Food &amp; QSR</div><div class="clients-cell-name">Bungry's</div></div>
-      <div class="clients-cell"><div class="clients-cell-ind">Food &amp; QSR</div><div class="clients-cell-name">Kolhapur Cha Rassa</div></div>
-      <div class="clients-cell"><div class="clients-cell-ind">Food &amp; QSR</div><div class="clients-cell-name">Wok Toss Hospitality</div></div>
-      <div class="clients-cell"><div class="clients-cell-ind">Delivery</div><div class="clients-cell-name">Atlantis Brewpub</div></div>
-      <div class="clients-cell"><div class="clients-cell-ind">Delivery</div><div class="clients-cell-name">Saffron Basil</div></div>
-      <div class="clients-cell"><div class="clients-cell-ind">Hospitality</div><div class="clients-cell-name">AARNA</div></div>
-      <div class="clients-cell"><div class="clients-cell-ind">Hospitality</div><div class="clients-cell-name">The Sepoy Grande</div></div>
-      <div class="clients-cell"><div class="clients-cell-ind">Hospitality</div><div class="clients-cell-name">The Classique</div></div>
-      <div class="clients-cell"><div class="clients-cell-ind">Hospitality</div><div class="clients-cell-name">Tres Leches Hospitality</div></div>
-      <div class="clients-cell"><div class="clients-cell-ind">Laundry</div><div class="clients-cell-name">Kupaico</div></div>
-      <div class="clients-cell"><div class="clients-cell-ind">Laundry</div><div class="clients-cell-name">Laundry Bhaiya</div></div>
-      <div class="clients-cell"><div class="clients-cell-ind">Real Estate</div><div class="clients-cell-name">Rent N Stay</div></div>
-      <div class="clients-cell"><div class="clients-cell-ind">Real Estate</div><div class="clients-cell-name">CashMyRent</div></div>
-      <div class="clients-cell"><div class="clients-cell-ind">Real Estate</div><div class="clients-cell-name">the switch.</div></div>
-      <div class="clients-cell"><div class="clients-cell-ind">Real Estate</div><div class="clients-cell-name">Ciao Green</div></div>
-      <div class="clients-cell"><div class="clients-cell-ind">Logistics</div><div class="clients-cell-name">SP Freight Systems</div></div>
-      <div class="clients-cell"><div class="clients-cell-ind">Logistics</div><div class="clients-cell-name">Prime Logistics</div></div>
-      <div class="clients-cell"><div class="clients-cell-ind">Consumer</div><div class="clients-cell-name">Verte</div></div>
-      <div class="clients-cell"><div class="clients-cell-ind">Consumer</div><div class="clients-cell-name">Modern Taste</div></div>
-      <div class="clients-cell"><div class="clients-cell-ind">Consumer</div><div class="clients-cell-name">Kaarmik</div></div>
-      <div class="clients-cell"><div class="clients-cell-ind">Consumer</div><div class="clients-cell-name">The Kohi Project</div></div>
-      <div class="clients-cell"><div class="clients-cell-ind">Fintech</div><div class="clients-cell-name">SwarnaSqaure</div></div>
-      <div class="clients-cell"><div class="clients-cell-ind">Fintech</div><div class="clients-cell-name">Finvayu</div></div>
-      <div class="clients-cell"><div class="clients-cell-ind">Health</div><div class="clients-cell-name">Physio Studio</div></div>
-      <div class="clients-cell"><div class="clients-cell-ind">Startups</div><div class="clients-cell-name">AI Smart Bin</div></div>
-      <div class="clients-cell"><div class="clients-cell-ind">Startups</div><div class="clients-cell-name">Wekitsak</div></div>
-      <div class="clients-cell"><div class="clients-cell-ind">Travel</div><div class="clients-cell-name">Layovered</div></div>
-      <div class="clients-cell"><div class="clients-cell-ind">Hospitality</div><div class="clients-cell-name">Ekaay Hospitality</div></div>
-      <div class="clients-cell"><div class="clients-cell-ind">Travel</div><div class="clients-cell-name">Elysian Trails</div></div>
-    </div>
+<section class="section how">
+ <div class="wrap">
+  <div class="eyebrow">Why it works</div>
+  <h2>We stay until<br><em>it runs without us.</em></h2>
+  <div class="how-grid">
+   <div class="reveal"><b>01</b><h4>Find the real problem</h4><p>We read the books, the apps and the floor before we write a single slide.</p></div>
+   <div class="reveal"><b>02</b><h4>Build the fix</h4><p>Models, SOPs, software, brand: whatever the problem needs, built by the same team.</p></div>
+   <div class="reveal"><b>03</b><h4>Put it to work</h4><p>We train the team, run it with them and fix what breaks in the first months.</p></div>
+   <div class="reveal"><b>04</b><h4>Show the number</h4><p>Every engagement ends with a metric the owner can check without us.</p></div>
   </div>
+ </div>
 </section>
 
-<!-- ── CTA ── -->
+<section class="section">
+ <div class="wrap">
+  <div class="sec-head reveal">
+   <div><div class="eyebrow">What we delivered</div><h2>One team.<br><em>Every discipline.</em></h2></div>
+   <p>Most firms do one thing. Our clients usually need four. This is what each engagement actually covered.</p>
+  </div>
+  <div class="matrix-wrap reveal"><table class="matrix"><thead><tr><th>Client</th><th>Strategy</th><th>Operations</th><th>Finance</th><th>Brand</th><th>Software</th><th>Growth</th><th>Raise</th></tr></thead><tbody><tr><td>Kupaico<small>Laundry</small></td><td><span class="dot" aria-label="Strategy"></span></td><td><span class="dot" aria-label="Operations"></span></td><td><span class="dot" aria-label="Finance"></span></td><td><span class="dot" aria-label="Brand"></span></td><td><span class="dot" aria-label="Software"></span></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot off" aria-label=""></span></td></tr><tr><td>Laundry Bhaiya<small>Laundry</small></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot" aria-label="Operations"></span></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot" aria-label="Brand"></span></td><td><span class="dot" aria-label="Software"></span></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot off" aria-label=""></span></td></tr><tr><td>Atlantis Brewpub<small>Restaurants</small></td><td><span class="dot" aria-label="Strategy"></span></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot" aria-label="Growth"></span></td><td><span class="dot off" aria-label=""></span></td></tr><tr><td>Gully Bowls<small>Food &amp; QSR</small></td><td><span class="dot" aria-label="Strategy"></span></td><td><span class="dot" aria-label="Operations"></span></td><td><span class="dot" aria-label="Finance"></span></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot off" aria-label=""></span></td></tr><tr><td>Bungry&#x27;s<small>Food &amp; QSR</small></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot" aria-label="Finance"></span></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot" aria-label="Raise"></span></td></tr><tr><td>Kolhapur Cha Rassa<small>Food &amp; QSR</small></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot" aria-label="Finance"></span></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot" aria-label="Raise"></span></td></tr><tr><td>The Sepoy Grande<small>Hospitality</small></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot" aria-label="Operations"></span></td><td><span class="dot" aria-label="Finance"></span></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot off" aria-label=""></span></td></tr><tr><td>Rent N Stay · CashMyRent<small>Real estate</small></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot" aria-label="Operations"></span></td><td><span class="dot" aria-label="Finance"></span></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot" aria-label="Software"></span></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot off" aria-label=""></span></td></tr><tr><td>the switch.<small>Real estate</small></td><td><span class="dot" aria-label="Strategy"></span></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot" aria-label="Finance"></span></td><td><span class="dot" aria-label="Brand"></span></td><td><span class="dot" aria-label="Software"></span></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot off" aria-label=""></span></td></tr><tr><td>Ciao Green<small>Real estate</small></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot" aria-label="Finance"></span></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot" aria-label="Raise"></span></td></tr><tr><td>SP Freight Systems<small>Logistics</small></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot" aria-label="Operations"></span></td><td><span class="dot" aria-label="Finance"></span></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot" aria-label="Software"></span></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot off" aria-label=""></span></td></tr><tr><td>Prime Logistics<small>Logistics</small></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot" aria-label="Brand"></span></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot" aria-label="Growth"></span></td><td><span class="dot off" aria-label=""></span></td></tr><tr><td>Verte<small>Consumer</small></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot" aria-label="Finance"></span></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot" aria-label="Raise"></span></td></tr><tr><td>Modern Taste<small>Consumer</small></td><td><span class="dot" aria-label="Strategy"></span></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot" aria-label="Growth"></span></td><td><span class="dot off" aria-label=""></span></td></tr><tr><td>Kaarmik<small>Consumer</small></td><td><span class="dot" aria-label="Strategy"></span></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot" aria-label="Finance"></span></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot off" aria-label=""></span></td></tr><tr><td>SwarnaSqaure<small>Fintech</small></td><td><span class="dot" aria-label="Strategy"></span></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot" aria-label="Finance"></span></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot" aria-label="Raise"></span></td></tr><tr><td>Finvayu<small>Fintech</small></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot" aria-label="Finance"></span></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot" aria-label="Raise"></span></td></tr><tr><td>Physio Studio<small>Health</small></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot" aria-label="Finance"></span></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot" aria-label="Raise"></span></td></tr><tr><td>AI Smart Bin<small>Startups</small></td><td><span class="dot" aria-label="Strategy"></span></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot" aria-label="Growth"></span></td><td><span class="dot off" aria-label=""></span></td></tr><tr><td>Wekitsak<small>Startups</small></td><td><span class="dot" aria-label="Strategy"></span></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot" aria-label="Growth"></span></td><td><span class="dot off" aria-label=""></span></td></tr><tr><td>Layovered<small>Travel</small></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot" aria-label="Finance"></span></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot" aria-label="Raise"></span></td></tr><tr><td>Elysian Trails<small>Travel</small></td><td><span class="dot" aria-label="Strategy"></span></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot off" aria-label=""></span></td><td><span class="dot" aria-label="Growth"></span></td><td><span class="dot off" aria-label=""></span></td></tr></tbody></table></div>
+ </div>
+</section>
+
+<section class="section sand" id="clients">
+ <div class="wrap">
+  <div class="sec-head reveal">
+   <div><div class="eyebrow">The full portfolio</div><h2>29 businesses,<br><em>10 industries.</em></h2></div>
+   <p>Filter by industry. Every name here trusted us with something real: their operations, their money, their software or the story they tell investors.</p>
+  </div>
+  <div class="filters" role="group" aria-label="Filter by industry"><button type="button" data-ind="all" class="active" aria-pressed="true">All<sup>29</sup></button><button type="button" data-ind="laundry" class="" aria-pressed="false">Laundry<sup>2</sup></button><button type="button" data-ind="food" class="" aria-pressed="false">Food &amp; restaurants<sup>6</sup></button><button type="button" data-ind="hospitality" class="" aria-pressed="false">Hospitality<sup>5</sup></button><button type="button" data-ind="realestate" class="" aria-pressed="false">Real estate<sup>3</sup></button><button type="button" data-ind="logistics" class="" aria-pressed="false">Logistics<sup>2</sup></button><button type="button" data-ind="consumer" class="" aria-pressed="false">Consumer<sup>4</sup></button><button type="button" data-ind="fintech" class="" aria-pressed="false">Fintech<sup>2</sup></button><button type="button" data-ind="health" class="" aria-pressed="false">Health<sup>1</sup></button><button type="button" data-ind="startups" class="" aria-pressed="false">Startups &amp; travel<sup>4</sup></button></div>
+  <div class="cgrid"><article class="ccard" data-ind="laundry"><div class="ccard-top"><img class="lg" src="/assets/logos/clients/kupaico.webp" alt="Kupaico" loading="lazy"><span class="ccard-ind">Laundry</span></div><h4>Kupaico</h4><p>Brand, MIS, payroll, partner agreements and the Track app for a multi-store laundry network.</p><div class="ccard-m"><b>11</b><span>stores on one system</span></div><div class="ccard-caps"><span>Strategy</span><span>Operations</span><span>Finance</span><span>Brand</span><span>Software</span></div></article><article class="ccard" data-ind="laundry"><div class="ccard-top"><img class="lg" src="/assets/logos/clients/laundry-bhaiya.webp" alt="Laundry Bhaiya" loading="lazy"><span class="ccard-ind">Laundry</span></div><h4>Laundry Bhaiya</h4><p>Customer site, admin console and partner app on one platform.</p><div class="ccard-m"><b>3</b><span>apps, one platform</span></div><div class="ccard-caps"><span>Operations</span><span>Brand</span><span>Software</span></div></article><article class="ccard" data-ind="food"><div class="ccard-top"><span class="mono" aria-hidden="true">AB</span><span class="ccard-ind">Restaurants</span></div><h4>Atlantis Brewpub</h4><p>Delivery-app spend rebuilt from discount machine to revenue line.</p><div class="ccard-m"><b>+41.5%</b><span>order value, one month</span></div><div class="ccard-caps"><span>Strategy</span><span>Growth</span></div></article><article class="ccard" data-ind="food"><div class="ccard-top"><img class="lg" src="/assets/logos/clients/gully-bowls.webp" alt="Gully Bowls" loading="lazy"><span class="ccard-ind">Food &amp; QSR</span></div><h4>Gully Bowls</h4><p>Nine costed SOP workbooks and an outlet model that holds at location two.</p><div class="ccard-m"><b>9</b><span>costed SOP workbooks</span></div><div class="ccard-caps"><span>Strategy</span><span>Operations</span><span>Finance</span></div></article><article class="ccard" data-ind="food"><div class="ccard-top"><img class="lg" src="/assets/logos/clients/bungrys.webp" alt="Bungry&#x27;s" loading="lazy"><span class="ccard-ind">Food &amp; QSR</span></div><h4>Bungry&#x27;s</h4><p>Books rebuilt into a P&amp;L, GST and tax filed, franchise deck corrected.</p><div class="ccard-caps"><span>Finance</span><span>Raise</span></div></article><article class="ccard" data-ind="food"><div class="ccard-top"><span class="mono" aria-hidden="true">KC</span><span class="ccard-ind">Food &amp; QSR</span></div><h4>Kolhapur Cha Rassa</h4><p>Financial model and investor deck for a first raise.</p><div class="ccard-caps"><span>Finance</span><span>Raise</span></div></article><article class="ccard" data-ind="food"><div class="ccard-top"><img class="lg" src="/assets/logos/clients/wok-toss.webp" alt="Wok Toss Hospitality" loading="lazy"><span class="ccard-ind">Food &amp; QSR</span></div><h4>Wok Toss Hospitality</h4><p>Kitchen-network partner on the Atlantis delivery engagement.</p><div class="ccard-caps"><span>Operations</span></div></article><article class="ccard" data-ind="food"><div class="ccard-top"><img class="lg" src="/assets/logos/clients/saffron-basil.webp" alt="Saffron Basil" loading="lazy"><span class="ccard-ind">Restaurants</span></div><h4>Saffron Basil</h4><p>Delivery-channel review and spend rationalisation.</p><div class="ccard-caps"><span>Growth</span></div></article><article class="ccard" data-ind="hospitality"><div class="ccard-top"><span class="mono" aria-hidden="true">AA</span><span class="ccard-ind">Hospitality</span></div><h4>AARNA</h4><p>252 raw materials coded into one costed master.</p><div class="ccard-m"><b>252</b><span>raw materials, one master</span></div><div class="ccard-caps"><span>Operations</span></div></article><article class="ccard" data-ind="hospitality"><div class="ccard-top"><span class="mono" aria-hidden="true">SG</span><span class="ccard-ind">Hospitality</span></div><h4>The Sepoy Grande</h4><p>Operating systems and financial structure for a boutique hotel.</p><div class="ccard-caps"><span>Operations</span><span>Finance</span></div></article><article class="ccard" data-ind="hospitality"><div class="ccard-top"><span class="mono" aria-hidden="true">CL</span><span class="ccard-ind">Hospitality</span></div><h4>The Classique</h4><p>Rooftop restaurant set-up plan, SOPs and outlet MIS.</p><div class="ccard-caps"><span>Operations</span></div></article><article class="ccard" data-ind="hospitality"><div class="ccard-top"><img class="lg" src="/assets/logos/clients/tres-leches.webp" alt="Tres Leches Hospitality" loading="lazy"><span class="ccard-ind">Hospitality</span></div><h4>Tres Leches Hospitality</h4><p>Hospitality partner on shared engagements.</p><div class="ccard-caps"><span>Operations</span></div></article><article class="ccard" data-ind="realestate"><div class="ccard-top"><img class="lg" src="/assets/logos/clients/cashmyrent.webp" alt="Rent N Stay · CashMyRent" loading="lazy"><span class="ccard-ind">Real estate</span></div><h4>Rent N Stay · CashMyRent</h4><p>Audit turned product: rent collection, check-ins and daily reconciliation.</p><div class="ccard-m"><b>Daily</b><span>reconciliation, was monthly</span></div><div class="ccard-caps"><span>Operations</span><span>Finance</span><span>Software</span></div></article><article class="ccard" data-ind="realestate"><div class="ccard-top"><img class="lg" src="/assets/logos/clients/the-switch.webp" alt="the switch." loading="lazy"><span class="ccard-ind">Real estate</span></div><h4>the switch.</h4><p>A co-living company from zero: entity, leases, 50-flat model, brand and site.</p><div class="ccard-m"><b>50</b><span>flats modelled &amp; launched</span></div><div class="ccard-caps"><span>Strategy</span><span>Finance</span><span>Brand</span><span>Software</span></div></article><article class="ccard" data-ind="realestate"><div class="ccard-top"><img class="lg" src="/assets/logos/clients/ciao-green.webp" alt="Ciao Green" loading="lazy"><span class="ccard-ind">Real estate</span></div><h4>Ciao Green</h4><p>Investor deck and financial model for a project raising capital.</p><div class="ccard-caps"><span>Finance</span><span>Raise</span></div></article><article class="ccard" data-ind="logistics"><div class="ccard-top"><img class="lg" src="/assets/logos/clients/sp-freight.webp" alt="SP Freight Systems" loading="lazy"><span class="ccard-ind">Logistics</span></div><h4>SP Freight Systems</h4><p>A freight operating system with live profit per trip, in six releases.</p><div class="ccard-m"><b>6</b><span>OS releases shipped</span></div><div class="ccard-caps"><span>Operations</span><span>Finance</span><span>Software</span></div></article><article class="ccard" data-ind="logistics"><div class="ccard-top"><img class="lg" src="/assets/logos/clients/prime-logistics.webp" alt="Prime Logistics" loading="lazy"><span class="ccard-ind">Logistics</span></div><h4>Prime Logistics</h4><p>Brand, website and capability deck for a 1,000+ vehicle fleet.</p><div class="ccard-m"><b>1,000+</b><span>vehicles, one brand</span></div><div class="ccard-caps"><span>Brand</span><span>Growth</span></div></article><article class="ccard" data-ind="consumer"><div class="ccard-top"><span class="mono" aria-hidden="true">VE</span><span class="ccard-ind">Consumer</span></div><h4>Verte</h4><p>Financial model and investor deck for an equity raise.</p><div class="ccard-caps"><span>Finance</span><span>Raise</span></div></article><article class="ccard" data-ind="consumer"><div class="ccard-top"><span class="mono" aria-hidden="true">MT</span><span class="ccard-ind">Consumer</span></div><h4>Modern Taste</h4><p>Go-to-market into organised retail.</p><div class="ccard-caps"><span>Strategy</span><span>Growth</span></div></article><article class="ccard" data-ind="consumer"><div class="ccard-top"><span class="mono" aria-hidden="true">KA</span><span class="ccard-ind">Consumer</span></div><h4>Kaarmik</h4><p>Strategy and financial structuring.</p><div class="ccard-caps"><span>Strategy</span><span>Finance</span></div></article><article class="ccard" data-ind="consumer"><div class="ccard-top"><span class="mono" aria-hidden="true">KP</span><span class="ccard-ind">Consumer</span></div><h4>The Kohi Project</h4><p>Raw-material master and daily closing stock from supplier invoices.</p><div class="ccard-caps"><span>Operations</span></div></article><article class="ccard" data-ind="fintech"><div class="ccard-top"><span class="mono" aria-hidden="true">SW</span><span class="ccard-ind">Fintech</span></div><h4>SwarnaSqaure</h4><p>Spotted a forward-contract trap and built the lawful operating route.</p><div class="ccard-caps"><span>Strategy</span><span>Finance</span><span>Raise</span></div></article><article class="ccard" data-ind="fintech"><div class="ccard-top"><img class="lg" src="/assets/logos/clients/finvayu.webp" alt="Finvayu" loading="lazy"><span class="ccard-ind">Fintech</span></div><h4>Finvayu</h4><p>Financial model and investor deck in the capital-access space.</p><div class="ccard-caps"><span>Finance</span><span>Raise</span></div></article><article class="ccard" data-ind="health"><div class="ccard-top"><span class="mono" aria-hidden="true">PS</span><span class="ccard-ind">Health</span></div><h4>Physio Studio</h4><p>Caught a margin formula showing 100% margins; rebuilt the model.</p><div class="ccard-caps"><span>Finance</span><span>Raise</span></div></article><article class="ccard" data-ind="startups"><div class="ccard-top"><span class="mono" aria-hidden="true">AS</span><span class="ccard-ind">Startups</span></div><h4>AI Smart Bin</h4><p>Go-to-market and legal research for municipal waste.</p><div class="ccard-caps"><span>Strategy</span><span>Growth</span></div></article><article class="ccard" data-ind="startups"><div class="ccard-top"><img class="lg" src="/assets/logos/clients/wekitsak.webp" alt="Wekitsak" loading="lazy"><span class="ccard-ind">Startups</span></div><h4>Wekitsak</h4><p>Pricing model and go-to-market for a B2B product.</p><div class="ccard-caps"><span>Strategy</span><span>Growth</span></div></article><article class="ccard" data-ind="startups"><div class="ccard-top"><span class="mono" aria-hidden="true">LA</span><span class="ccard-ind">Travel</span></div><h4>Layovered</h4><p>Financial model and capital structure.</p><div class="ccard-caps"><span>Finance</span><span>Raise</span></div></article><article class="ccard" data-ind="startups"><div class="ccard-top"><span class="mono" aria-hidden="true">ET</span><span class="ccard-ind">Travel</span></div><h4>Elysian Trails</h4><p>Growth strategy for a travel brand.</p><div class="ccard-caps"><span>Strategy</span><span>Growth</span></div></article><article class="ccard" data-ind="hospitality"><div class="ccard-top"><span class="mono" aria-hidden="true">EH</span><span class="ccard-ind">Hospitality</span></div><h4>Ekaay Hospitality</h4><p>F&amp;B consulting partner on hotel outlets.</p><div class="ccard-caps"><span>Operations</span></div></article></div>
+ </div>
+</section>
+
+<section class="section">
+ <div class="wrap">
+  <div class="sec-head reveal">
+   <div><div class="eyebrow">In good company</div><h2>The names<br><em>behind the numbers.</em></h2></div>
+   <p>Founders, families and operators across Bengaluru and beyond.</p>
+  </div>
+  <div class="wall reveal"><div><img class="lg" src="/assets/logos/clients/kupaico.webp" alt="Kupaico" loading="lazy"></div><div><img class="lg" src="/assets/logos/clients/laundry-bhaiya.webp" alt="Laundry Bhaiya" loading="lazy"></div><div><img class="lg" src="/assets/logos/clients/gully-bowls.webp" alt="Gully Bowls" loading="lazy"></div><div><img class="lg" src="/assets/logos/clients/bungrys.webp" alt="Bungry&#x27;s" loading="lazy"></div><div><img class="lg" src="/assets/logos/clients/wok-toss.webp" alt="Wok Toss Hospitality" loading="lazy"></div><div><img class="lg" src="/assets/logos/clients/saffron-basil.webp" alt="Saffron Basil" loading="lazy"></div><div><img class="lg" src="/assets/logos/clients/tres-leches.webp" alt="Tres Leches Hospitality" loading="lazy"></div><div><img class="lg" src="/assets/logos/clients/cashmyrent.webp" alt="Rent N Stay · CashMyRent" loading="lazy"></div><div><img class="lg" src="/assets/logos/clients/the-switch.webp" alt="the switch." loading="lazy"></div><div><img class="lg" src="/assets/logos/clients/ciao-green.webp" alt="Ciao Green" loading="lazy"></div><div><img class="lg" src="/assets/logos/clients/sp-freight.webp" alt="SP Freight Systems" loading="lazy"></div><div><img class="lg" src="/assets/logos/clients/prime-logistics.webp" alt="Prime Logistics" loading="lazy"></div><div><img class="lg" src="/assets/logos/clients/finvayu.webp" alt="Finvayu" loading="lazy"></div><div><img class="lg" src="/assets/logos/clients/wekitsak.webp" alt="Wekitsak" loading="lazy"></div><div><span class="lg wordmark">Atlantis Brewpub</span></div><div><span class="lg wordmark">Kolhapur Cha Rassa</span></div><div><span class="lg wordmark">AARNA</span></div><div><span class="lg wordmark">The Sepoy Grande</span></div><div><span class="lg wordmark">The Classique</span></div><div><span class="lg wordmark">Verte</span></div><div><span class="lg wordmark">Modern Taste</span></div><div><span class="lg wordmark">Kaarmik</span></div><div><span class="lg wordmark">The Kohi Project</span></div><div><span class="lg wordmark">SwarnaSqaure</span></div><div><span class="lg wordmark">Physio Studio</span></div><div><span class="lg wordmark">AI Smart Bin</span></div><div><span class="lg wordmark">Layovered</span></div><div><span class="lg wordmark">Elysian Trails</span></div><div><span class="lg wordmark">Ekaay Hospitality</span></div><div class="wall-you"><a href="/contact" data-conversation-open>Your business<br><em>here next ↗</em></a></div></div>
+ </div>
+</section>
+
 <section class="cta">
   <div class="wrap">
     <div>
       <div class="eyebrow">Put it on our desk</div>
-      <h2>Your next challenge.<br><em>Our next conversation.</em></h2>
+      <h2>Your business could be<br><em>case number six.</em></h2>
     </div>
     <a class="btn light closing-action" href="/contact" data-conversation-open><span>Start a conversation</span><span class="cta-orbit" aria-hidden="true">↗</span></a>
   </div>
@@ -543,5 +323,13 @@
 <footer id="footer"><div class="footer wrap"><div class="footer-top"><div><a class="brand" href="/" aria-label="TCG home"><span class="logo-crop"><img src="/assets/TCG-LOGO.png" alt="TCG"></span><span class="brand-descriptor">THE<br>CONSULTING<br>GROUP</span></a><p>Business consulting. Practical execution.<br>We solve problems. Yours could be next.</p></div><div><h4>Explore</h4><div class="footer-links"><a href="/services">Our expertise</a><a href="/industries">Our industries</a><a href="/work">Selected work</a><a href="/about">The firm</a></div></div><div><h4>Move forward</h4><div class="footer-links"><a href="/services/marketing">Marketing &amp; growth</a><a href="/services/brand">Brand positioning &amp; design</a><a href="/services/technology">Custom software &amp; automation</a><a href="/services/finance">Finance &amp; pitch decks</a><a href="/wealth">TCG Wealth</a><a href="/contact">Start a conversation</a></div></div><div><h4>Find us</h4><div class="footer-links"><a href="mailto:umesh@tcg.ind.in">umesh@tcg.ind.in</a><a href="https://wa.me/918217716904" target="_blank" rel="noopener noreferrer">Message Umesh on WhatsApp ↗</a><span>Bengaluru, Karnataka<br>India</span></div></div></div><div class="footer-bottom"><span>© 2026 The Consulting Group. All rights reserved.</span><a href="mailto:umesh@tcg.ind.in">umesh@tcg.ind.in ↗</a><span>Bengaluru. Built for the real world.</span></div></div></footer>
 
 <noscript><style>.mobile-toggle{display:none}@media(max-width:700px){.nav{height:auto;min-height:86px;flex-wrap:wrap;padding-bottom:16px}.nav-links{display:flex!important;position:static!important;inset:auto!important;height:auto!important;width:100%;padding:15px 0!important;flex-direction:row;flex-wrap:wrap;gap:15px;background:var(--paper);color:var(--ink)}.nav-links a{font-size:13px!important}}</style></noscript>
-<script src="/content.js?v=18work"></script><script src="/experience.js?v=18work"></script><script src="/engagement.js?v=18work"></script><script src="/seo.js?v=18work"></script><script src="/app.js?v=18work"></script>
+<script src="/content.js?v=19work"></script><script src="/experience.js?v=19work"></script><script src="/engagement.js?v=19work"></script><script src="/seo.js?v=19work"></script><script src="/app.js?v=19work"></script>
+<script>
+(function(){
+ var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target);}})},{threshold:.18});
+ document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+ var bs=document.querySelectorAll('.filters button');
+ bs.forEach(function(b){b.addEventListener('click',function(){bs.forEach(function(x){x.classList.toggle('active',x===b);x.setAttribute('aria-pressed',x===b)});var k=b.dataset.ind;document.querySelectorAll('.ccard').forEach(function(c){c.hidden=!(k==='all'||c.dataset.ind===k)})})});
+})();
+</script>
 </body></html>
