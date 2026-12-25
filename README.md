@@ -4,7 +4,7 @@ Live website source for The Consulting Group, Bengaluru. Official email: **umesh
 
 ## Website
 
-The repository root serves 23 public pages: eight consulting practices, four industries, selected work, the firm, TCG Wealth and contact. Pages are generated as complete HTML with regular URLs, individual search metadata, canonical links and a sitemap. Vercel deploys `main` using its existing static hosting configuration.
+The repository root serves 24 public pages: eight consulting practices, four industries, selected work, clients, the firm, TCG Wealth and contact. Pages are generated as complete HTML with regular URLs, individual search metadata, canonical links and a sitemap. Vercel deploys `main` using its existing static hosting configuration.
 
 After changing templates, content, or SEO metadata, rebuild and validate before committing:
 
@@ -18,14 +18,15 @@ python3 scripts/preview.py 4321
 Open `http://127.0.0.1:4321/`. The preview server supports the same clean URLs as production. No packages or external build dependencies are required. Generated HTML is committed, so Vercel does not need a build step.
 
 - `app.js`: shared page templates and browser interactions.
-- `content.js`: practice, industry and project content.
+- `content.js`: practice, industry and project content, including the projects and client names on the home page (`homeWork`, `homeClients`).
 - `engagement.js`: assistant answers, session continuity and NDA/meeting request review.
 - `experience.js`: interactive priorities, disclosures and challenge routing.
 - `seo.js`: page titles, descriptions and production domain.
 - `scripts/build.cjs`: prerenders the pages, structured data, robots.txt and sitemap.xml.
 - `styles.css`: responsive layout and visual system.
 - `assets/`: logo, founder portrait, concept cityscape and sourced sector photographs.
-- `index.html`, root and nested `.html` pages: generated files; edit the templates rather than these outputs.
+- `index.html`, root and nested `.html` pages: generated files; edit the templates rather than these outputs. The browser rebuilds each page from the templates, so an edit made only in the file is never seen by visitors. `check.cjs` fails when the two differ.
+- `work.html` and `clients.html`: the exception. Their `<main data-static>` is written by hand and edited in the file. The build keeps it and refreshes only the title, descriptions, structured data, header and footer.
 
 Old `/#/services/...` links migrate to the corresponding clean URL, preserving enquiry query parameters. `/sectors` redirects to `/industries`. Archived design files are excluded from indexing via an `X-Robots-Tag` response header.
 

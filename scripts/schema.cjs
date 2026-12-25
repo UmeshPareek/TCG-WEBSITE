@@ -12,8 +12,8 @@ module.exports=function structuredData(api,route,page){
   graph.push({'@type':'Service','@id':serviceId,name:service?service.name:'TCG Wealth business funding',serviceType:service?service.name:'Business funding and debt financing',description:page.description,url,provider:{'@id':orgId},areaServed:{'@type':'Country',name:'India'}});
  }
  // These pages show a matching breadcrumb trail in their HTML.
- if(['services','industries','work','about','contact'].includes(family)){
-  const roots={services:'Expertise',industries:'Industries',work:'Our work',about:'The firm',contact:'Contact'};
+ if(['services','industries','work','clients','about','contact'].includes(family)){
+  const roots={services:'Expertise',industries:'Industries',work:'Our work',clients:'Clients',about:'The firm',contact:'Contact'};
   const crumbs=[['Home',base+'/'],[roots[family],base+'/'+family]];
   if(id)crumbs.push([service?.short||sector?.short||project?.name,url]);
   const breadcrumbId=url+'#breadcrumb';webPage.breadcrumb={'@id':breadcrumbId};

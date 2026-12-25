@@ -1,7 +1,14 @@
 const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict');
 process.chdir(path.resolve(__dirname,'..'));
 const sitemap=fs.readFileSync('sitemap.xml','utf8');const urls=[...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].map(m=>new URL(m[1]));
-assert.equal(urls.length,23);
+assert.equal(urls.length,24);
+// Each file must say what app.js shows once it runs; otherwise visitors and search engines see different pages.
+const build=require('./build.cjs');
+assert.equal(sitemap,build.sitemap,'Sitemap lists every page: run node scripts/build.cjs');
+for(const route of [...build.routes,'404']){
+ const file=build.fileFor(route);
+ assert(build.tidy(fs.readFileSync(file,'utf8'))===build.tidy(build.makePage(route)),`${file} differs from the templates: change app.js, content.js or seo.js, then run node scripts/build.cjs`);
+}
 const titles=new Set(),descriptions=new Set();
 for(const url of urls){
  const file=url.pathname==='/'?'index.html':url.pathname.slice(1)+'.html';const html=fs.readFileSync(file,'utf8');

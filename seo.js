@@ -4,7 +4,7 @@ const seoPages={
  services:['TCG | Consulting Services','Explore business consulting services from TCG: strategy, digital marketing, branding, operations, software, finance, compliance and legal coordination.'],
  industries:['TCG | Industries','Consulting for hospitality, logistics, real estate and sports businesses. Connect your sector’s needs with strategy, marketing, operations and technology.'],
  clients:['TCG | Clients','27 businesses across 10 industries: laundry, restaurants, hospitality, real estate, logistics, fintech and more. See every TCG client and what we delivered.'],
- work:['TCG | Work across industries','Explore TCG projects for CashMyRent, SP Freight Systems, Gully Bowls and the switch. See the software, branding, financial models and operating tools delivered.'],
+ work:['TCG | Work across industries','TCG’s work across food, logistics, real estate, laundry, fintech and more. 30+ businesses advised, built and run since 2025.'],
  about:['TCG | The Firm','Meet The Consulting Group and founder Umesh Pareek. A Bengaluru consulting firm connecting strategy, marketing, operations, technology and business finance.'],
  wealth:['TCG Wealth | Business Funding','Explore business funding for expansion and daily operations with TCG Wealth. Discuss your funding needs with our Bengaluru team, serving businesses across India.'],
  contact:['TCG | Contact','Discuss your business challenge with TCG. Request an introduction or an NDA, then email Umesh Pareek about strategy, marketing, operations, software or funding.'],
