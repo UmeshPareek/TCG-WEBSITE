@@ -35,3 +35,14 @@ assert.equal(vm.runInContext('sectionHeaderOffset()',context),0);
 measuredHeader.position='fixed';measuredHeader.height=86.5;
 assert.equal(vm.runInContext('sectionHeaderOffset()',context),87);
 console.log('Verified sticky, overlay and responsive header offsets for section alignment.');
+
+// Where a visitor came from: the tag on the link first, then the site before this one.
+context.URL=URL;
+const from=(search,referrer)=>vm.runInContext(`arrivalSource(${JSON.stringify(search)},${JSON.stringify(referrer)},'www.tcg.ind.in')`,context);
+assert.equal(from('?utm_source=Instagram','https://www.google.com/'),'instagram');
+assert.equal(from('?utm_source=%3Cscript%3E',''),'other');assert.equal(from('?utm_source=',''),'direct');
+assert.equal(from('',''),'direct');assert.equal(from('','https://www.tcg.ind.in/work'),null);
+for(const [site,source] of [['https://www.google.co.in/','google'],['https://lnkd.in/x','linkedin'],['android-app://com.linkedin.android/','linkedin'],['https://l.instagram.com/','instagram'],['https://m.youtube.com/','youtube'],['https://t.co/a','x'],['https://news.example.com/a','news.example.com'],['https://notgoogle.example/','notgoogle.example'],['not a link','other']])assert.equal(from('',site),source,site);
+assert(html.includes('name="extra"')&&html.includes('tabindex="-1"'),'Hidden field for form robots');
+assert(html.includes('Send your request')&&html.includes('id="privacy-note"')&&!html.includes('We’ll prepare a message'),'Contact page says what the form does');
+console.log('Verified visit sources and the contact page words.');
