@@ -786,7 +786,7 @@ const cases = [
   }
 ];
 
-// Selected work on the home page, in order. Kupaico has no page of its own, so it opens its story on the Work page.
+// Selected work on the home page, in order. Kupaico and Atlantis have no page of their own, so they open their story on the Work page.
 const homeWork = [
   {
     "id": "kupaico",
@@ -794,6 +794,13 @@ const homeWork = [
     "name": "Kupaico",
     "label": "Laundry network · Operations & tech",
     "short": "One operating system behind 11 laundry stores: brand, website, payroll, MIS and the app every store now runs on."
+  },
+  {
+    "id": "atlantis",
+    "href": "/work#atlantis",
+    "name": "Atlantis Brewpub",
+    "label": "Food & beverage · Delivery-app growth",
+    "short": "Delivery-app spend rebuilt from discount to revenue. Order value up 41.5% in one month."
   },
   {
     "id": "sp-freight",
@@ -820,5 +827,5 @@ const homeWork = [
     "short": "9 costed SOP workbooks and an outlet model that holds up at the second location."
   }
 ];
-const homeClients = ["Kupaico", "SP Freight", "Rent N Stay", "Laundry Bhaiya", "the switch.", "Gully Bowls", "CashMyRent", "Verte"];
+const homeClients = ["Kupaico", "Atlantis Brewpub", "SP Freight", "Rent N Stay", "Laundry Bhaiya", "the switch.", "Gully Bowls", "CashMyRent", "Verte"];
 const esc = s => String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
