@@ -785,4 +785,47 @@ const cases = [
     "art": "rent"
   }
 ];
+
+// Selected work on the home page, in order. Kupaico and Atlantis have no page of their own, so they open their story on the Work page.
+const homeWork = [
+  {
+    "id": "kupaico",
+    "href": "/work#kupaico",
+    "name": "Kupaico",
+    "label": "Laundry network · Operations & tech",
+    "short": "One operating system behind 11 laundry stores: brand, website, payroll, MIS and the app every store now runs on."
+  },
+  {
+    "id": "atlantis",
+    "href": "/work#atlantis",
+    "name": "Atlantis Brewpub",
+    "label": "Food & beverage · Delivery-app growth",
+    "short": "Delivery-app spend rebuilt from discount to revenue. Order value up 41.5% in one month."
+  },
+  {
+    "id": "sp-freight",
+    "name": "SP Freight Systems",
+    "label": "Logistics & supply chain",
+    "short": "From placements in Excel to live profit on every trip. A freight OS in 6 releases."
+  },
+  {
+    "id": "cashmyrent",
+    "name": "Rent N Stay · CashMyRent",
+    "label": "Real estate & PropTech",
+    "short": "An audit that turned into a product. Cash reconciled every day, not monthly."
+  },
+  {
+    "id": "the-switch",
+    "name": "the switch.",
+    "label": "Real estate & co-living",
+    "short": "A co-living company built from zero: incorporated, financed on paper and launched online."
+  },
+  {
+    "id": "gully-bowls",
+    "name": "Gully Bowls",
+    "label": "Food & beverage · QSR",
+    "short": "9 costed SOP workbooks and an outlet model that holds up at the second location."
+  }
+];
+const homeClients = ["Kupaico", "Atlantis Brewpub", "SP Freight", "Rent N Stay", "Laundry Bhaiya", "the switch.", "Gully Bowls", "CashMyRent", "Verte"];
 const esc = s => String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
