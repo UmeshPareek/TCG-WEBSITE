@@ -55,3 +55,5 @@ body:not(.utilities-ready):not(.assistant-engaged) #tcg-assistant,body:not(.util
 
 
 @media(max-width:700px){.wealth-need-row{grid-template-columns:25px 1fr;gap:14px;padding:25px 0}.wealth-need-row p{grid-column:2;font-size:16px}.wealth-need-row h3{font-size:27px}.wealth-need-row .number{align-self:start;padding-top:4px}.wealth-need-label{font-size:12px}.wealth-needs .section-top{margin-bottom:32px}}
+.form-extra{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}#conversation-form [aria-disabled=true]{opacity:.6;cursor:progress}#privacy-note{margin-top:16px}
+#conversation-result{scroll-margin-top:130px;overflow-wrap:anywhere}#conversation-result .request-preview{margin-top:18px}#conversation-result .text-link{margin-right:28px}
